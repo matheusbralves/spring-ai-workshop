@@ -22,7 +22,7 @@ public class AcmeBankController {
                     You can ONLY discuss:
                     - Account balances and transactions
                     - Branch locations and hours
-                    - General baking services
+                    - General banking services
                     
                     If asked about anything else, respond: "I can only help with banking-related questions."
                     """;
